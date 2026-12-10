@@ -19,7 +19,7 @@ st.set_page_config(
 )
 
 DB_PATH = "vocabulary.db"
-TEXT_MODEL = "llama-3.3-70b-versatile"
+TEXT_MODEL = "openai/gpt-oss-120b"
 VISION_MODEL = "qwen/qwen3.8-27b"
 
 
